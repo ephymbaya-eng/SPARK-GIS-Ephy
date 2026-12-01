@@ -1,0 +1,1720 @@
+{
+  "capturedAtUtc": "2026-09-14T17:25:59.7843878Z",
+  "libraryRoot": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts",
+  "oneDriveRoot": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive",
+  "gitStatusBefore": [
+    " M \"1_SPARK-GIS_pfs_tools/35_01 dams_cl, dams_polysurfs; create tables.sql\"",
+    " M \"1_SPARK-GIS_pfs_tools/35_02 make_dam_geom; define function.sql\"",
+    " D \"35p dams_polysurfs; create (make_dam) .sql\"",
+    " M \"ZZZ SKETCHPAD.sql\"",
+    "?? ../.dbeaver/",
+    "?? ../.project",
+    "?? ../.settings/",
+    "?? \"19b exclusions_buffer; buffer and catchment intersects.sql\"",
+    "?? \"1_SPARK-GIS_pfs_tools/52t wwy with drop shaft; from cl and array.sql\"",
+    "?? \"21b calc cand_reservoirs OLD.sql\"",
+    "?? \"25 tunnel route along contour EXP 2.sql\"",
+    "?? \"25 tunnel route along contour POC.sql\"",
+    "?? \"ZZZ contours SKETCHPAD.sql\""
+  ],
+  "dbeaverProjectSha256": "85D693ED256C7ED7F31090889984BA884A5E1B7285E415DBC858876C9196EC3A",
+  "records": [
+    {
+      "id": "SQL-001",
+      "origin": "Scripts",
+      "originalRelativePath": "19b exclusions_buffer; buffer and catchment intersects.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\19b exclusions_buffer; buffer and catchment intersects.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/19b exclusions_buffer; buffer and catchment intersects.sql",
+      "externalArchive": false,
+      "sha256": "2ED0F027825A50BBC9DD16DFE994DA2707778E3535233C89F966856ADD32B56F",
+      "bytes": 497,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "exclusions_buffer; buffer and catchment intersects",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-002",
+      "origin": "Scripts",
+      "originalRelativePath": "21b calc cand_reservoirs OLD.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\21b calc cand_reservoirs OLD.sql",
+      "destinationRelativePath": "9_archive/21b calc cand_reservoirs OLD.sql",
+      "externalArchive": false,
+      "sha256": "3416F6E8A5D760D73F725DC5278500DC77AA439101A9A332D79E129FAB67589D",
+      "bytes": 2484,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [
+        "DELETE",
+        "INSERT",
+        "UPDATE"
+      ],
+      "topic": "Reservoirs and project outputs",
+      "purpose": "calc cand_reservoirs OLD",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-003",
+      "origin": "Scripts",
+      "originalRelativePath": "21p_EXP calc cand_reservoris.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\21p_EXP calc cand_reservoris.sql",
+      "destinationRelativePath": "8_experiments/21p_EXP calc cand_reservoris.sql",
+      "externalArchive": false,
+      "sha256": "DC7CFCB344CD4B42BA986CA223A113E4E83AFA03ABADE9F28A854C41320E3102",
+      "bytes": 3262,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [],
+      "topic": "Reservoirs and project outputs",
+      "purpose": "EXP calc cand_reservoris",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-004",
+      "origin": "Scripts",
+      "originalRelativePath": "25 tunnel route along contour EXP 2.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\25 tunnel route along contour EXP 2.sql",
+      "destinationRelativePath": "8_experiments/25 tunnel route along contour EXP 2.sql",
+      "externalArchive": false,
+      "sha256": "F1C95B3D4E8071CCC7DDAF6A1FCDAB41CE54E83729D501C1DDF4380FFDF0DDD8",
+      "bytes": 1663,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [],
+      "topic": "Tunnel routing and costing",
+      "purpose": "tunnel route along contour EXP 2",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-005",
+      "origin": "Scripts",
+      "originalRelativePath": "25 tunnel route along contour POC.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\25 tunnel route along contour POC.sql",
+      "destinationRelativePath": "8_experiments/25 tunnel route along contour POC.sql",
+      "externalArchive": false,
+      "sha256": "2AC600AD5634FBE9BCF2E1322745E8BAFE6D7AA54C05053EE8F9CF4D2E2032ED",
+      "bytes": 1771,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [],
+      "topic": "Tunnel routing and costing",
+      "purpose": "tunnel route along contour POC",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-006",
+      "origin": "Scripts",
+      "originalRelativePath": "ZZZ contours SKETCHPAD.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\ZZZ contours SKETCHPAD.sql",
+      "destinationRelativePath": "8_experiments/ZZZ contours SKETCHPAD.sql",
+      "externalArchive": false,
+      "sha256": "07CE339976320D584E291E3783C2E470D412DDF4E9B926FA068AA97B1DC8D8BB",
+      "bytes": 2483,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "ZZZ contours SKETCHPAD",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-007",
+      "origin": "Scripts",
+      "originalRelativePath": "ZZZ SKETCHPAD.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\ZZZ SKETCHPAD.sql",
+      "destinationRelativePath": "8_experiments/ZZZ SKETCHPAD.sql",
+      "externalArchive": false,
+      "sha256": "1B9D2F98058B6EC97226FB0ECC43DE052FF71A55F2A9681CAD1C448843AAA2EA",
+      "bytes": 1728,
+      "schemasMentioned": [
+        "png",
+        "public"
+      ],
+      "operationsDetected": [
+        "UPDATE"
+      ],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "ZZZ SKETCHPAD",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-008",
+      "origin": "Scripts",
+      "originalRelativePath": "0_SPARK-GIS_screen_tools/20p cand_projects; create point_geom, xs_geom.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\0_SPARK-GIS_screen_tools\\20p cand_projects; create point_geom, xs_geom.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/20p calc cand_projects.sql",
+      "externalArchive": false,
+      "sha256": "5134ED8D51DD2CEAACE37F78D7423E3471BA478E4D4F92743B54344052ADE56A",
+      "bytes": 1845,
+      "schemasMentioned": [
+        "png",
+        "public"
+      ],
+      "operationsDetected": [
+        "ALTER",
+        "DELETE",
+        "INSERT",
+        "UPDATE",
+        "VACUUM"
+      ],
+      "topic": "Candidate generation",
+      "purpose": "cand_projects; create point_geom, xs_geom",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-009",
+      "origin": "Scripts",
+      "originalRelativePath": "0_SPARK-GIS_screen_tools/21p calc cand_reservoirs.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\0_SPARK-GIS_screen_tools\\21p calc cand_reservoirs.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/21p calc cand_reservoirs.sql",
+      "externalArchive": false,
+      "sha256": "11F4CAFD72A1789A4FF196451257FB705DF593D4E57BFAEC30431F0E17A9FC5C",
+      "bytes": 3331,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [
+        "ALTER",
+        "DELETE",
+        "INSERT"
+      ],
+      "topic": "Reservoirs and project outputs",
+      "purpose": "calc cand_reservoirs",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-010",
+      "origin": "Scripts",
+      "originalRelativePath": "0_SPARK-GIS_screen_tools/22p calc_tunnels.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\0_SPARK-GIS_screen_tools\\22p calc_tunnels.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/22p calc_tunnels.sql",
+      "externalArchive": false,
+      "sha256": "2F952DC5A65B12D9AB0301FA519FED5325B56145994C0A55E2C6D2F0E00E4DC6",
+      "bytes": 2282,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [
+        "UPDATE"
+      ],
+      "topic": "Tunnel routing and costing",
+      "purpose": "calc_tunnels",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-011",
+      "origin": "Scripts",
+      "originalRelativePath": "0_SPARK-GIS_screen_tools/23p window fn; cand_reservoirs crest length and dam height.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\0_SPARK-GIS_screen_tools\\23p window fn; cand_reservoirs crest length and dam height.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/23p window fn; cand_reservoirs crest length and dam height.sql",
+      "externalArchive": false,
+      "sha256": "FA9547415FA7922255FA66F223782ED94A4C7F990EEAF24103C3F969807CEAA5",
+      "bytes": 469,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [],
+      "topic": "Reservoirs and project outputs",
+      "purpose": "window fn; cand_reservoirs crest length and dam height",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-012",
+      "origin": "Scripts",
+      "originalRelativePath": "1_SPARK-GIS_pfs_tools/35_01 dams_cl, dams_polysurfs; create tables.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\1_SPARK-GIS_pfs_tools\\35_01 dams_cl, dams_polysurfs; create tables.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/35_01 dams_cl, dams_polysurfs; create tables.sql",
+      "externalArchive": false,
+      "sha256": "CCAAD807333F9C13ECEBD502D5BEBA90E8471880D5F3F9953AE0F22CABE58C2D",
+      "bytes": 1055,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [
+        "CREATE"
+      ],
+      "topic": "Dam geometry",
+      "purpose": "01 dams_cl, dams_polysurfs; create tables",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-013",
+      "origin": "Scripts",
+      "originalRelativePath": "1_SPARK-GIS_pfs_tools/35_02 make_dam_geom; define function.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\1_SPARK-GIS_pfs_tools\\35_02 make_dam_geom; define function.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/35_02 make_dam_geom; define function.sql",
+      "externalArchive": false,
+      "sha256": "01BD3E98061C423A9546900FA7E5EB6311D3D8CB081C67CC1A927F4AE7CAAB53",
+      "bytes": 8318,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [
+        "CREATE",
+        "DELETE",
+        "INSERT"
+      ],
+      "topic": "Dam geometry",
+      "purpose": "02 make_dam_geom; define function",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-014",
+      "origin": "Scripts",
+      "originalRelativePath": "1_SPARK-GIS_pfs_tools/52t wwy with drop shaft; from cl and array.sql",
+      "originalPath": "C:\\Users\\NU17924\\git\\repository\\General\\Scripts\\1_SPARK-GIS_pfs_tools\\52t wwy with drop shaft; from cl and array.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/project_specific/52t wwy with drop shaft; from cl and array.sql",
+      "externalArchive": false,
+      "sha256": "DA5B42C64EC308A4C1B8F37A3EEB1B78185AA6C6B5240E580EE8511052789031",
+      "bytes": 4522,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [
+        "CREATE",
+        "DROP",
+        "INSERT",
+        "UPDATE"
+      ],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "wwy with drop shaft; from cl and array",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-015",
+      "origin": "OneDrive",
+      "originalRelativePath": "01 close gaps in multilinestrings.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\01 close gaps in multilinestrings.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/01 close gaps in multilinestrings.sql",
+      "externalArchive": false,
+      "sha256": "6880CB7DB961612C294F44509340E29A2909BDC52D1B4FE821D15B5069010F73",
+      "bytes": 532,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [
+        "UPDATE"
+      ],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "close gaps in multilinestrings",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-016",
+      "origin": "OneDrive",
+      "originalRelativePath": "02 update linestring geom with list of other strings.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\02 update linestring geom with list of other strings.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/02 update linestring geom with list of other strings.sql",
+      "externalArchive": false,
+      "sha256": "712D6BC7343B3156FF2EA6DB3AEB2A7314268C081E757AB17E3E1FF567C57438",
+      "bytes": 286,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [
+        "UPDATE"
+      ],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "update linestring geom with list of other strings",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-017",
+      "origin": "OneDrive",
+      "originalRelativePath": "03 calc gradient, dist from road linestringz.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\03 calc gradient, dist from road linestringz.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/03 calc gradient, dist from road linestringz.sql",
+      "externalArchive": false,
+      "sha256": "73F54FE01C167AB9C6C196A868E0627642931C60CD43EDA01234A07528D6688F",
+      "bytes": 842,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "calc gradient, dist from road linestringz",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-018",
+      "origin": "OneDrive",
+      "originalRelativePath": "05t add reg intervals to linestring.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\05t add reg intervals to linestring.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/05t add reg intervals to linestring.sql",
+      "externalArchive": false,
+      "sha256": "7ABD846E11AABF5060B1AE31D580A0D96CDC2022BEB4096BACC02E2319E2E4F6",
+      "bytes": 815,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "add reg intervals to linestring",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-019",
+      "origin": "OneDrive",
+      "originalRelativePath": "08b riverline_chainages; create at intervals.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\08b riverline_chainages; create at intervals.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/08b riverline_chainages; create at intervals.sql",
+      "externalArchive": false,
+      "sha256": "940FDA6E5F2E16B10B58271E593CC577C9433470F17D2C7BB964040679F1A6EF",
+      "bytes": 1005,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [
+        "INSERT"
+      ],
+      "topic": "River preparation",
+      "purpose": "riverline_chainages; create at intervals",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-020",
+      "origin": "OneDrive",
+      "originalRelativePath": "09b river_cl4; reverse river segs, del short orphans .sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\09b river_cl4; reverse river segs, del short orphans .sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/09b river_cl4; reverse river segs, del short orphans .sql",
+      "externalArchive": false,
+      "sha256": "7A17A038B8881B689D8AF10DBC2B4D338ECFD1C62AAC669D3456EC022B2B3727",
+      "bytes": 2594,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [
+        "DELETE",
+        "UPDATE"
+      ],
+      "topic": "River preparation",
+      "purpose": "river_cl4; reverse river segs, del short orphans ",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-021",
+      "origin": "OneDrive",
+      "originalRelativePath": "10b riv_cl_merged; create river reach from cl segs (do loop).sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\10b riv_cl_merged; create river reach from cl segs (do loop).sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/10b riv_cl_merged; create river reach from cl segs (do loop).sql",
+      "externalArchive": false,
+      "sha256": "A7DD174E1CE85A6C3B9AC5A5F63304F68D091B7D7BAFB6DBF45BEE32C862D9D0",
+      "bytes": 1893,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [
+        "CREATE",
+        "DELETE",
+        "DROP",
+        "INSERT"
+      ],
+      "topic": "River preparation",
+      "purpose": "riv_cl_merged; create river reach from cl segs (do loop)",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-022",
+      "origin": "OneDrive",
+      "originalRelativePath": "10p riv_cl_merged; create river reach from cl segs (do loop).sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\10p riv_cl_merged; create river reach from cl segs (do loop).sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/10p riv_cl_merged; create river reach from cl segs (do loop).sql",
+      "externalArchive": false,
+      "sha256": "9961F7400F51EEC788A718C40D3EDF39D319AE75308FCD4E1ECD2FEA563E8C5C",
+      "bytes": 1860,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [
+        "CREATE",
+        "DELETE",
+        "DROP",
+        "INSERT"
+      ],
+      "topic": "River preparation",
+      "purpose": "riv_cl_merged; create river reach from cl segs (do loop)",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-023",
+      "origin": "OneDrive",
+      "originalRelativePath": "10t river_cl_z; make_river.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\10t river_cl_z; make_river.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/10t river_cl_z; make_river.sql",
+      "externalArchive": false,
+      "sha256": "A53FB8BC0B7FF632064298F7D7597A1E9DC097302D9EA922C23CF988C34E5F42",
+      "bytes": 538,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "River preparation",
+      "purpose": "river_cl_z; make_river",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-024",
+      "origin": "OneDrive",
+      "originalRelativePath": "11t river_cl_z; linemerge river testzm by catchment.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\11t river_cl_z; linemerge river testzm by catchment.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/11t river_cl_z; linemerge river testzm by catchment.sql",
+      "externalArchive": false,
+      "sha256": "85E923BC103CB394387C730BBE40171103055F9828133BC5F5CB1E99B88D639F",
+      "bytes": 562,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "River preparation",
+      "purpose": "river_cl_z; linemerge river testzm by catchment",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-025",
+      "origin": "OneDrive",
+      "originalRelativePath": "12t river_cl_zm; add in mvalues.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\12t river_cl_zm; add in mvalues.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/12t river_cl_zm; add in mvalues.sql",
+      "externalArchive": false,
+      "sha256": "156759CAAC4F8AE43E5CE69BCE06B92126F61C0DDA7EF22B4257D7B8336EF61F",
+      "bytes": 947,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [],
+      "topic": "River preparation",
+      "purpose": "river_cl_zm; add in mvalues",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-026",
+      "origin": "OneDrive",
+      "originalRelativePath": "19t get pipeline from contour.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\19t get pipeline from contour.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/project_specific/19t get pipeline from contour.sql",
+      "externalArchive": false,
+      "sha256": "488D8A1A1299B9DDBBB6E7D6BCAD9FE0BCDF346DE9617AC55B9DDC1C8591E2FC",
+      "bytes": 1118,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "get pipeline from contour",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-027",
+      "origin": "OneDrive",
+      "originalRelativePath": "20b calc cand_projects.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\20b calc cand_projects.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/20b calc cand_projects.sql",
+      "externalArchive": false,
+      "sha256": "34BE37B3652FEFDC232C09A23E8CEBF9D207CAECCA395279100CFAF09F310D3E",
+      "bytes": 3032,
+      "schemasMentioned": [
+        "balui",
+        "public"
+      ],
+      "operationsDetected": [
+        "ALTER",
+        "DELETE",
+        "INSERT",
+        "UPDATE",
+        "VACUUM"
+      ],
+      "topic": "Candidate generation",
+      "purpose": "calc cand_projects",
+      "reviewStatus": "Known SQL defect; see README; not validated"
+    },
+    {
+      "id": "SQL-028",
+      "origin": "OneDrive",
+      "originalRelativePath": "20t calc cand_projects.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\20t calc cand_projects.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/20t calc cand_projects.sql",
+      "externalArchive": false,
+      "sha256": "5E7B3ADE678C71EE17FE5D1B6A30EEF532B795BFB78581956EF292224B14496A",
+      "bytes": 1348,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [
+        "DELETE",
+        "INSERT",
+        "UPDATE"
+      ],
+      "topic": "Candidate generation",
+      "purpose": "calc cand_projects",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-029",
+      "origin": "OneDrive",
+      "originalRelativePath": "20t simplify contours.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\20t simplify contours.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/project_specific/20t simplify contours.sql",
+      "externalArchive": false,
+      "sha256": "569FF1761D8E2B1D8591E712D7FD70D4AB0F088FF465919BA7CBF7944E84FA05",
+      "bytes": 269,
+      "schemasMentioned": [
+        "belaga"
+      ],
+      "operationsDetected": [
+        "INSERT"
+      ],
+      "topic": "Contours and spatial geometry",
+      "purpose": "simplify contours",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-030",
+      "origin": "OneDrive",
+      "originalRelativePath": "21b calc cand_reservoirs.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\21b calc cand_reservoirs.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/21b calc cand_reservoirs.sql",
+      "externalArchive": false,
+      "sha256": "AC1B2F9A3A0BF72920813619853836FF9F99FC5BAC343151C23584D727AEE706",
+      "bytes": 3052,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [
+        "ALTER",
+        "DELETE",
+        "INSERT"
+      ],
+      "topic": "Reservoirs and project outputs",
+      "purpose": "calc cand_reservoirs",
+      "reviewStatus": "Known SQL defect; see README; not validated"
+    },
+    {
+      "id": "SQL-031",
+      "origin": "OneDrive",
+      "originalRelativePath": "21t calc cand_reservoirs.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\21t calc cand_reservoirs.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/21t calc cand_reservoirs.sql",
+      "externalArchive": false,
+      "sha256": "6946080EFDC68E130884F3E211FB77C131C120125D9211C9888CBA61FC3761B8",
+      "bytes": 2464,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [
+        "DELETE",
+        "INSERT",
+        "UPDATE"
+      ],
+      "topic": "Reservoirs and project outputs",
+      "purpose": "calc cand_reservoirs",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-032",
+      "origin": "OneDrive",
+      "originalRelativePath": "22b calc_tunnels.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\22b calc_tunnels.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/22b calc_tunnels.sql",
+      "externalArchive": false,
+      "sha256": "46EE7499EAC74A4469AA18400F2DE4D245092310DC5506D193740D43A6694C84",
+      "bytes": 2236,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [
+        "ALTER",
+        "DELETE",
+        "INSERT"
+      ],
+      "topic": "Tunnel routing and costing",
+      "purpose": "calc_tunnels",
+      "reviewStatus": "Known SQL defect; see README; not validated"
+    },
+    {
+      "id": "SQL-033",
+      "origin": "OneDrive",
+      "originalRelativePath": "22t calc_tunnel.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\22t calc_tunnel.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/22t calc_tunnel.sql",
+      "externalArchive": false,
+      "sha256": "85B576EE3799D362097EEFD9357DB155A561B349FC6EEF1064E30DB8FAB27621",
+      "bytes": 1460,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [
+        "UPDATE"
+      ],
+      "topic": "Tunnel routing and costing",
+      "purpose": "calc_tunnel",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-034",
+      "origin": "OneDrive",
+      "originalRelativePath": "23b summary; cand_projects.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\23b summary; cand_projects.sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/23b summary; cand_projects.sql",
+      "externalArchive": false,
+      "sha256": "C483EC10D711F15903FC8AFA0C92B2BEDEB463AA74F3BB7D4CF0432A71CE0333",
+      "bytes": 3332,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [],
+      "topic": "Reservoirs and project outputs",
+      "purpose": "summary; cand_projects",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-035",
+      "origin": "OneDrive",
+      "originalRelativePath": "23t create cand_outputs view .sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\23t create cand_outputs view .sql",
+      "destinationRelativePath": "0_SPARK-GIS_screen_tools/project_specific/23t create cand_outputs view .sql",
+      "externalArchive": false,
+      "sha256": "AA024A85507145FA801399B58F5F62B3D3C20F3D8644EE30F88652FAF79D4D52",
+      "bytes": 941,
+      "schemasMentioned": [],
+      "operationsDetected": [
+        "CREATE",
+        "DROP"
+      ],
+      "topic": "Reservoirs and project outputs",
+      "purpose": "create cand_outputs view ",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-036",
+      "origin": "OneDrive",
+      "originalRelativePath": "35p dams_polysurfs; create (make_dam) .sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\35p dams_polysurfs; create (make_dam) .sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/project_specific/35p dams_polysurfs; create (make_dam) .sql",
+      "externalArchive": false,
+      "sha256": "4E23669C653FCBFDE2A6C43A269AA0CDF4B6077F7D7D9CA5BE6FECB3BF963736",
+      "bytes": 6045,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [
+        "CREATE",
+        "DELETE",
+        "INSERT",
+        "UPDATE"
+      ],
+      "topic": "Dam geometry",
+      "purpose": "dams_polysurfs; create (make_dam) ",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-037",
+      "origin": "OneDrive",
+      "originalRelativePath": "35t RUN make_dam_geom .sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\35t RUN make_dam_geom .sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/project_specific/35t RUN make_dam_geom .sql",
+      "externalArchive": false,
+      "sha256": "CFCC5D831B1784B2D91FCE126C9F2E8226F14992E10698B3BC908E2A5BD637E7",
+      "bytes": 222,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "RUN make_dam_geom ",
+      "reviewStatus": "Compatibility review required; see README"
+    },
+    {
+      "id": "SQL-038",
+      "origin": "OneDrive",
+      "originalRelativePath": "36 excavation pit TEST.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\36 excavation pit TEST.sql",
+      "destinationRelativePath": "8_experiments/36 excavation pit TEST.sql",
+      "externalArchive": false,
+      "sha256": "CD47146A0326F3658DB1DFEFEF9317C28518FA9AA0499108231DD9821D47718C",
+      "bytes": 2317,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [
+        "DELETE",
+        "INSERT"
+      ],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "excavation pit TEST",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-039",
+      "origin": "OneDrive",
+      "originalRelativePath": "50 shortest line with defined gradient.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\50 shortest line with defined gradient.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/50 shortest line with defined gradient.sql",
+      "externalArchive": false,
+      "sha256": "1F256A7424E67510CB1B0DFCD2A965E6333538281F903660AEDD57ABC8DFB4E2",
+      "bytes": 407,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "shortest line with defined gradient",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-040",
+      "origin": "OneDrive",
+      "originalRelativePath": "51 Update linestring with start & end z.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\51 Update linestring with start & end z.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/51 Update linestring with start & end z.sql",
+      "externalArchive": false,
+      "sha256": "AFECA20333C971AE9C802A94BE34A509155DDFA8C0060440E4AD8F47831040B4",
+      "bytes": 414,
+      "schemasMentioned": [],
+      "operationsDetected": [
+        "UPDATE"
+      ],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "Update linestring with start & end z",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-041",
+      "origin": "OneDrive",
+      "originalRelativePath": "51t wwy update to diag 3d.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\51t wwy update to diag 3d.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/project_specific/51t wwy update to diag 3d.sql",
+      "externalArchive": false,
+      "sha256": "137E4350A8BCF586CFEC03832B332CA9041ADAED4740F2B74ED58392E83B529B",
+      "bytes": 488,
+      "schemasMentioned": [],
+      "operationsDetected": [
+        "UPDATE"
+      ],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "wwy update to diag 3d",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-042",
+      "origin": "OneDrive",
+      "originalRelativePath": "53 make PH polysurf.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\53 make PH polysurf.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/53 make PH polysurf.sql",
+      "externalArchive": false,
+      "sha256": "34F5A13643B67409F37FA65FA6FB145551F48D6FEEE6DE4003CA3D0DE8101CAD",
+      "bytes": 428,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "make PH polysurf",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-043",
+      "origin": "OneDrive",
+      "originalRelativePath": "53t steel_lining_check UPDATED.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\53t steel_lining_check UPDATED.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/project_specific/53t steel_lining_check UPDATED.sql",
+      "externalArchive": false,
+      "sha256": "E4F9368844368DD577E83A4AA5B341D03B2E6A7EAAA3A8DE618168E539F53B13",
+      "bytes": 2206,
+      "schemasMentioned": [
+        "balui",
+        "trusan"
+      ],
+      "operationsDetected": [
+        "INSERT"
+      ],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "steel_lining_check UPDATED",
+      "reviewStatus": "Compatibility review required; see README"
+    },
+    {
+      "id": "SQL-044",
+      "origin": "OneDrive",
+      "originalRelativePath": "54 get ground profile along penstock.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\54 get ground profile along penstock.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/54 get ground profile along penstock.sql",
+      "externalArchive": false,
+      "sha256": "725A3BF19B81E12BC1A612516DC61790CD88190267C063D2D5519B77C5C96913",
+      "bytes": 1267,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "get ground profile along penstock",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-045",
+      "origin": "OneDrive",
+      "originalRelativePath": "55 Access tunnel - shortest dist.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\55 Access tunnel - shortest dist.sql",
+      "destinationRelativePath": "1_SPARK-GIS_pfs_tools/55 Access tunnel - shortest dist.sql",
+      "externalArchive": false,
+      "sha256": "BB8AED2B49C4A1AC144D3359B7BADEB79304E0BA9BAE8FD1E318E17389296B64",
+      "bytes": 426,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Tunnel routing and costing",
+      "purpose": "Access tunnel - shortest dist",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-046",
+      "origin": "OneDrive",
+      "originalRelativePath": "60 contours from gpkg text.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\60 contours from gpkg text.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/60 contours from gpkg text.sql",
+      "externalArchive": false,
+      "sha256": "E3C350B7FACA9AE9CE608A19830AD3661A69BCD4AB9B3073D37542E4D991FBF8",
+      "bytes": 620,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [
+        "ALTER",
+        "CREATE",
+        "VACUUM"
+      ],
+      "topic": "Contours and spatial geometry",
+      "purpose": "contours from gpkg text",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-047",
+      "origin": "OneDrive",
+      "originalRelativePath": "61 proj_contours; filter, simplify, insert.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\61 proj_contours; filter, simplify, insert.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/61 proj_contours; filter, simplify, insert.sql",
+      "externalArchive": false,
+      "sha256": "0D63E9E2972A72277F9523CBAE0A54ED96CAE59F05339DB0DFCAB097298471F0",
+      "bytes": 1371,
+      "schemasMentioned": [
+        "belaga",
+        "png",
+        "public",
+        "trusan"
+      ],
+      "operationsDetected": [
+        "ALTER",
+        "DELETE",
+        "INSERT"
+      ],
+      "topic": "Contours and spatial geometry",
+      "purpose": "proj_contours; filter, simplify, insert",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-048",
+      "origin": "OneDrive",
+      "originalRelativePath": "62 clip and merge different contour sets.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\62 clip and merge different contour sets.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/62 clip and merge different contour sets.sql",
+      "externalArchive": false,
+      "sha256": "D35762B55E76A81D8EFFB754EDC8BE7A59DBD18F668FD0BCD0D731C96ABEB905",
+      "bytes": 625,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "clip and merge different contour sets",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-049",
+      "origin": "OneDrive",
+      "originalRelativePath": "63 proj_contours; from intersection.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\63 proj_contours; from intersection.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/63 proj_contours; from intersection.sql",
+      "externalArchive": false,
+      "sha256": "2C8C9A9685BF310FC48B6AF2D14025F4427AF5988A39455241ECE9D798F2BDB8",
+      "bytes": 272,
+      "schemasMentioned": [
+        "balui"
+      ],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "proj_contours; from intersection",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-050",
+      "origin": "OneDrive",
+      "originalRelativePath": "70 linestring intersection with contour .sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\70 linestring intersection with contour .sql",
+      "destinationRelativePath": "3_SPARK-GIS_utilities/70 linestring intersection with contour .sql",
+      "externalArchive": false,
+      "sha256": "E1ADCED0BB53E2084CB33BDBAD9EB96615D80AFB27554CBCB171A85D70B2CC2A",
+      "bytes": 763,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "linestring intersection with contour ",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-051",
+      "origin": "OneDrive",
+      "originalRelativePath": "80 PG admin; add primary key to existing table.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\80 PG admin; add primary key to existing table.sql",
+      "destinationRelativePath": "3_SPARK-GIS_utilities/80 PG admin; add primary key to existing table.sql",
+      "externalArchive": false,
+      "sha256": "572E5253DAC56C5438932EA6A3E95817FA325FEF0E0FF1A91A2665EA848CD6F9",
+      "bytes": 1084,
+      "schemasMentioned": [
+        "balui",
+        "png"
+      ],
+      "operationsDetected": [
+        "ALTER",
+        "CREATE",
+        "DELETE"
+      ],
+      "topic": "Database administration",
+      "purpose": "PG admin; add primary key to existing table",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-052",
+      "origin": "OneDrive",
+      "originalRelativePath": "81 PG admin; monitor queries & users.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\81 PG admin; monitor queries & users.sql",
+      "destinationRelativePath": "3_SPARK-GIS_utilities/81 PG admin; monitor queries & users.sql",
+      "externalArchive": false,
+      "sha256": "195A679183E65993BF6F2CAD99477170AF3C5EDB678FF83AB6EE79CAF8BF8EC6",
+      "bytes": 1507,
+      "schemasMentioned": [
+        "png",
+        "trusan"
+      ],
+      "operationsDetected": [
+        "VACUUM"
+      ],
+      "topic": "Database administration",
+      "purpose": "PG admin; monitor queries & users",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-053",
+      "origin": "OneDrive",
+      "originalRelativePath": "82 PG admin; create indexes.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\82 PG admin; create indexes.sql",
+      "destinationRelativePath": "3_SPARK-GIS_utilities/82 PG admin; create indexes.sql",
+      "externalArchive": false,
+      "sha256": "9053A399FCC0A6EDCE327A292DC02B9171AA3EEEFD6550672683EB53F2DCC2F4",
+      "bytes": 374,
+      "schemasMentioned": [
+        "png",
+        "public"
+      ],
+      "operationsDetected": [
+        "CREATE"
+      ],
+      "topic": "Database administration",
+      "purpose": "PG admin; create indexes",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-054",
+      "origin": "OneDrive",
+      "originalRelativePath": "83 PG admin; register geom columns.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\83 PG admin; register geom columns.sql",
+      "destinationRelativePath": "3_SPARK-GIS_utilities/83 PG admin; register geom columns.sql",
+      "externalArchive": false,
+      "sha256": "C7F65018521B9EDF4052961EDCE9112C7CE80054BB64655E713C663B3A92ADF8",
+      "bytes": 363,
+      "schemasMentioned": [
+        "balui",
+        "public"
+      ],
+      "operationsDetected": [],
+      "topic": "Database administration",
+      "purpose": "PG admin; register geom columns",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-055",
+      "origin": "OneDrive",
+      "originalRelativePath": "99 repair short lines.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\99 repair short lines.sql",
+      "destinationRelativePath": "2_SPARK-GIS_data_preparation/99 repair short lines.sql",
+      "externalArchive": false,
+      "sha256": "1C477A2E2A50D249E015820D92775988321E1D48C022BAC40F97CAE70B77AE39",
+      "bytes": 195,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "repair short lines",
+      "reviewStatus": "Preserved working variant; not validated"
+    },
+    {
+      "id": "SQL-056",
+      "origin": "OneDrive",
+      "originalRelativePath": "create polygons from contour intersections.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\create polygons from contour intersections.sql",
+      "destinationRelativePath": "8_experiments/create polygons from contour intersections.sql",
+      "externalArchive": false,
+      "sha256": "1DB22E0F5E7F2662490D1C15B2C155DD54C3AF7826FE21BBACFFA729841FE643",
+      "bytes": 801,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "create polygons from contour intersections",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-057",
+      "origin": "OneDrive",
+      "originalRelativePath": "export polyhedralsurf to kml.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\export polyhedralsurf to kml.sql",
+      "destinationRelativePath": "3_SPARK-GIS_utilities/export polyhedralsurf to kml.sql",
+      "externalArchive": false,
+      "sha256": "9DC7B23EC382DF8763B3EDBA7BC56EE5EAD5D4FAC701A790BE1739AB3CD45394",
+      "bytes": 203,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "export polyhedralsurf to kml",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-058",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/00 delete short line from multilinestring.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\00 delete short line from multilinestring.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "38EA8CE0CE475C90DDE835FF07FDFBF8547E50E813B9FAED309BB88B8904B1C1",
+      "bytes": 232,
+      "schemasMentioned": [],
+      "operationsDetected": [
+        "UPDATE"
+      ],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "delete short line from multilinestring",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-059",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/00 linestring in polygon topology_check.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\00 linestring in polygon topology_check.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "CAAE4CDB2E48469CA8452E010362C398E5C23406E638DF7466967CC112210F46",
+      "bytes": 193,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "linestring in polygon topology_check",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-060",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/02 raster index.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\02 raster index.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "3D4012E2A748E97B6FFB9995743FF24887FEA9053A9A7C31A08D387BD4079BCE",
+      "bytes": 210,
+      "schemasMentioned": [],
+      "operationsDetected": [
+        "CREATE"
+      ],
+      "topic": "Database administration",
+      "purpose": "raster index",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-061",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/03 create sg_acc_wgs from QGIS import.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\03 create sg_acc_wgs from QGIS import.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "5DB40E0CCCF6B82ADDC17B53F665A88A692C623F5F67E9205995F6EBDAAFC5E1",
+      "bytes": 243,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "create sg_acc_wgs from QGIS import",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-062",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/04 simplify linestring.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\04 simplify linestring.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "C7FA39A1223F0D672DA395B8F9DA42C2084F8E63375E6D0DB4FDD9DEE3BD394D",
+      "bytes": 268,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "simplify linestring",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-063",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/06 join interval with z.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\06 join interval with z.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "91F424766A85F70FB9CF76A60BDB088631106774A976A7E0A00C35650C20120F",
+      "bytes": 383,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "join interval with z",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-064",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/07 split line at point.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\07 split line at point.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "370D0E48755CE34186707C1DDC22A7687785F4168C26EBEDACFCF4C6AF224CDE",
+      "bytes": 293,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "split line at point",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-065",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/08 sample XS line from raster.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\08 sample XS line from raster.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "55B157F2A8D0C1CE6B18E08F852D8739C5362B74CDDB766712CCB0398914E586",
+      "bytes": 94,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "sample XS line from raster",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-066",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/09 shorten line to other line .sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\09 shorten line to other line .sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "8BE0D4209CD67F1B43B0990570269F0DF63CA569BC1B26AB76E71644B0D2A8E1",
+      "bytes": 630,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "shorten line to other line ",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-067",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/12 MW-checker2.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\12 MW-checker2.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "8210EEC7C940DBCEBC4EBD236A44BF2C5D41A887CAB89D8D78A46FC486D464DA",
+      "bytes": 1935,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "MW-checker2",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-068",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/13p create chainage points along river_cl.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\13p create chainage points along river_cl.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "8C1289CB2DFE8FAA889910F066DF58E3803CFA176EEAAB8B2076653D1E6408BD",
+      "bytes": 502,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [],
+      "topic": "River preparation",
+      "purpose": "create chainage points along river_cl",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-069",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/13t create chainage points.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\13t create chainage points.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "AD2F436939D2B24082EF65BA2C836D9C25019EF3B527BF1A18175511DD3AA46B",
+      "bytes": 441,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [],
+      "topic": "River preparation",
+      "purpose": "create chainage points",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-070",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/14 BP ch and dist.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\14 BP ch and dist.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "CA14E3271A27BAEAFD5FF90828459BED81FB9E484DF7C308A582D7BC2A4162AC",
+      "bytes": 604,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "BP ch and dist",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-071",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/14t run_calculate_options.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\14t run_calculate_options.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "A396FDD276E645D726A5374AA0B80D8FE84FC7D7436D3B1E353A3D522D9BFE63",
+      "bytes": 610,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "run_calculate_options",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-072",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/15t calc MW options.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\15t calc MW options.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "66C90937A608858E8C1A61CDD19503EDF131FDE33680721D17FAAFE318441044",
+      "bytes": 664,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "calc MW options",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-073",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/16 group intersecting linestringz.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\16 group intersecting linestringz.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "4591E069233ED5BAB477CA6A541ACBC1487DECDAE6FA65BC07635A50DB552624",
+      "bytes": 465,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "group intersecting linestringz",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-074",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/16p calculate multiple dam XS.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\16p calculate multiple dam XS.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "18A69B879EB437C4C5838897E606021F6C493F34911F7AF993AD74FA5C7F8943",
+      "bytes": 535,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "calculate multiple dam XS",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-075",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/16t calculate multiple dam XS.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\16t calculate multiple dam XS.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "9A565269710544D3FCCD5AECD4688F8AD59BAA5FEFD330685EC87AC3C4D7F851",
+      "bytes": 508,
+      "schemasMentioned": [
+        "trusan"
+      ],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "calculate multiple dam XS",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-076",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/17t OLD calculate max dam points.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\17t OLD calculate max dam points.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "8FDB99DD19CF842155EE48287263EFD418DEB36D1E635F196D8A534925BEE0DE",
+      "bytes": 537,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "OLD calculate max dam points",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-077",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/21 clip contours within buffer.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\21 clip contours within buffer.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "9F7F8659E23A3AD97672284F3A7372CC60A98131F10D3E0FCCC52F97CDF74378",
+      "bytes": 445,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "clip contours within buffer",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-078",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/22 Clip contours outside envelope.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\22 Clip contours outside envelope.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "9B833BAC30B85CCF4F1B783820DF2923D9424F3F4D48ABF2C2F15D5F944AFC10",
+      "bytes": 387,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "Clip contours outside envelope",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-079",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/23 find nearest contour to point.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\23 find nearest contour to point.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "DED6058FB892B3814AE3972D5107EAC160978B6554C3BF846518579395DE1E94",
+      "bytes": 289,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "find nearest contour to point",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-080",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/30 Create tin from contours.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\30 Create tin from contours.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "342DE54319CC367FEFEEC1029BAEF798AC34C92A556DCC86E9D13982197BA79E",
+      "bytes": 684,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Contours and spatial geometry",
+      "purpose": "Create tin from contours",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-081",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/31 create valley polysurf from tin.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\31 create valley polysurf from tin.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "C46ADC77A6A1C39BA19BD4C615ECA0ED952621AF1A5DC533514862ECEB91DB54",
+      "bytes": 171,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "create valley polysurf from tin",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-082",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/32 create dam_polysurf from cl.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\32 create dam_polysurf from cl.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "543CAB5C93CC27CDA0F81012FC23A88F09AEFA2DCA84514579EB7390DF799181",
+      "bytes": 912,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "create dam_polysurf from cl",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-083",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/33 calc dam_net polysurf.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\33 calc dam_net polysurf.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "090050D901D232F3692DF8D30E9879B9A12091F64CE58A22FBD3AE4ECA65B9BD",
+      "bytes": 148,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "calc dam_net polysurf",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-084",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/34 create spillway_polysurf.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\34 create spillway_polysurf.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "416EA92AB741D6440B065799D6CF48CB8AC1BEC6830F3AD253007E1A64D53090",
+      "bytes": 1421,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "create spillway_polysurf",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-085",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/53 OLD steel lining check (Bergh-Cristensen) REV.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\53 OLD steel lining check (Bergh-Cristensen) REV.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "9C87B7F1E6C620A757DA238A233D25D913656F27480509F78BE8C6D71A958698",
+      "bytes": 695,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "OLD steel lining check (Bergh-Cristensen) REV",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-086",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/53 OLD steel lining check (Bergh-Cristensen).sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\53 OLD steel lining check (Bergh-Cristensen).sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "DE773B1232E8B5103F1C951A51C52A69F3EF1E4B192CBB978B07208B7D1A19B0",
+      "bytes": 2272,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "OLD steel lining check (Bergh-Cristensen)",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-087",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/53 RUN calc steel lining.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\53 RUN calc steel lining.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "7D3ECAB68B500BC6B890AE2EFF1138BC334B6AFC1846AEE36DBA25FF4E4CF3DA",
+      "bytes": 332,
+      "schemasMentioned": [
+        "public",
+        "trusan"
+      ],
+      "operationsDetected": [],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "RUN calc steel lining",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-088",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/81 convert multline to linestring.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\81 convert multline to linestring.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "A8F9011EB56D9B0B3D5CEA1BDD5C0481C3BEF505AC9612D89522970912C4B072",
+      "bytes": 197,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "convert multline to linestring",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-089",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/82 simplify linestring.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\82 simplify linestring.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "DA45BB7EBD7FB6932D45B7B232DCC373750422E38CA9963C2E9099C2DC25FF9E",
+      "bytes": 198,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "simplify linestring",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-090",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/99 create cross sections.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\99 create cross sections.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "F0BC2CC32CB59640B3057E745A3A2BDAB6BCAAEB0AD11894E1C03011FF04010D",
+      "bytes": 2018,
+      "schemasMentioned": [],
+      "operationsDetected": [
+        "CREATE"
+      ],
+      "topic": "Geometry utilities and experiments",
+      "purpose": "create cross sections",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-091",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/XX create dam_polysurf from cl.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\XX create dam_polysurf from cl.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "1C6467252DA0AE732036B1A864C87C8F3A05415C9D1239A33C6D082679730D9E",
+      "bytes": 1088,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "XX create dam_polysurf from cl",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-092",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/XX create_dam_geom TEST.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\XX create_dam_geom TEST.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "3D735F7A883F29878DECC14C100C2E67235F9CDC442F6F04EF0F3B557C60A406",
+      "bytes": 404,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "XX create_dam_geom TEST",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-093",
+      "origin": "OneDrive",
+      "originalRelativePath": "999_superceded/XX dam_vol_from_cl.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\999_superceded\\XX dam_vol_from_cl.sql",
+      "destinationRelativePath": null,
+      "externalArchive": true,
+      "sha256": "57A80C57322445ADFDC0F236B5C82513E33BF74A8132D505329EEBF14BF04312",
+      "bytes": 1238,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "XX dam_vol_from_cl",
+      "reviewStatus": "External historical archive; not imported or functionally reviewed"
+    },
+    {
+      "id": "SQL-094",
+      "origin": "OneDrive",
+      "originalRelativePath": "sandpit/04p dump riv points, make grad.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\sandpit\\04p dump riv points, make grad.sql",
+      "destinationRelativePath": "8_experiments/sandpit/04p dump riv points, make grad.sql",
+      "externalArchive": false,
+      "sha256": "E23D697B60A7A577490CA3A0EF889B74F548B8E3A8A1A81528DB6D9112B02023",
+      "bytes": 482,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [],
+      "topic": "River preparation",
+      "purpose": "dump riv points, make grad",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-095",
+      "origin": "OneDrive",
+      "originalRelativePath": "sandpit/10p make_river_recursive.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\sandpit\\10p make_river_recursive.sql",
+      "destinationRelativePath": "8_experiments/sandpit/10p make_river_recursive.sql",
+      "externalArchive": false,
+      "sha256": "A4307DA95A5325C5C061FFB9489637BCC9DBCA9E2C6A707EF22E472B4709F5CF",
+      "bytes": 546,
+      "schemasMentioned": [
+        "png"
+      ],
+      "operationsDetected": [],
+      "topic": "River preparation",
+      "purpose": "make_river_recursive",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-096",
+      "origin": "OneDrive",
+      "originalRelativePath": "sandpit/36 excavation pit TEST v2.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\sandpit\\36 excavation pit TEST v2.sql",
+      "destinationRelativePath": "8_experiments/sandpit/36 excavation pit TEST v2.sql",
+      "externalArchive": false,
+      "sha256": "ACC31FE01BDACC69EDA072E5C30531142B15B411824302BDB097119652817805",
+      "bytes": 5805,
+      "schemasMentioned": [
+        "public"
+      ],
+      "operationsDetected": [
+        "CREATE",
+        "DELETE",
+        "DROP",
+        "INSERT"
+      ],
+      "topic": "Engineering geometry and profiles",
+      "purpose": "excavation pit TEST v2",
+      "reviewStatus": "Experiment/history; not validated"
+    },
+    {
+      "id": "SQL-097",
+      "origin": "OneDrive",
+      "originalRelativePath": "sandpit/36 RUN make_dam_geom_w_spill.sql",
+      "originalPath": "C:\\Users\\NU17924\\OneDrive - Surbana Jurong Private Limited\\Scripts_onedrive\\sandpit\\36 RUN make_dam_geom_w_spill.sql",
+      "destinationRelativePath": "8_experiments/sandpit/36 RUN make_dam_geom_w_spill.sql",
+      "externalArchive": false,
+      "sha256": "6BA571FC69F85501B469B970B463DBF6EBAA837F1068F4C50174E239F5C8C778",
+      "bytes": 40,
+      "schemasMentioned": [],
+      "operationsDetected": [],
+      "topic": "Dam geometry",
+      "purpose": "RUN make_dam_geom_w_spill",
+      "reviewStatus": "Compatibility review required; see README"
+    }
+  ]
+}
