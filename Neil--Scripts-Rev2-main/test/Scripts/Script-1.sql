@@ -1,1 +1,0 @@
-select * from png.dams_cl dc 
