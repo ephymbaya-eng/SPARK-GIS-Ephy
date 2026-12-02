@@ -1,1 +1,0 @@
-SELECT make_dam_geom_w_spill(4, -17.5); 
