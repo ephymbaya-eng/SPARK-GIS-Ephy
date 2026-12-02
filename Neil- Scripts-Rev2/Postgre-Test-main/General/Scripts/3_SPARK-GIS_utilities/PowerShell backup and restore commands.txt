@@ -1,0 +1,77 @@
+# PostgreSQL backup and restore commands (PowerShell)
+# ===================================================
+
+# Run only the command you need. Replace database_name, paths, archive names,
+# schema names and table names with the values for the target system. Use a
+# PostgreSQL client version compatible with the server. Keep passwords out of
+# scripts and command history; use an approved credential method.
+
+# 1. Inspect server logs
+# ----------------------
+
+# List log files, then follow the last 20 lines of a selected log file.
+Get-ChildItem -LiteralPath 'C:\Program Files\PostgreSQL\17\data\log'
+Get-Content -LiteralPath 'C:\Program Files\PostgreSQL\17\data\log\<log_file>.log' -Tail 20 -Wait
+
+# 2. Create a schema backup
+# -------------------------
+
+# Back up the trusan schema in custom format. The output folder must exist.
+# Replace database_name with the source database name.
+& 'C:\Program Files\PostgreSQL\17\bin\pg_dump.exe' -U postgres -F c -v -n trusan -f 'C:\Program Files\PostgreSQL\17\bkup\trusan.custom.backup' database_name
+
+# A successful command exit is only the first check: inspect the archive and
+# periodically test a restore into a separate database.
+& 'C:\Program Files\PostgreSQL\17\bin\pg_restore.exe' --list 'C:\Program Files\PostgreSQL\17\bkup\trusan.custom.backup'
+
+# 3. Inspect or run the existing scheduled backup
+# -----------------------------------------------
+
+# Show the saved batch script before running it. Inspect its backup destination,
+# retention rules and database target; this file does not contain that script.
+Get-Content -LiteralPath 'C:\Program Files\PostgreSQL\17\bkup_postgres.bat'
+
+# Show the scheduled task's definition and most recent run information.
+Get-ScheduledTask -TaskName 'bkup_postgres'
+Get-ScheduledTask -TaskName 'bkup_postgres' | Get-ScheduledTaskInfo
+
+# Start a scheduled run now; inspect task information afterward for its result.
+Start-ScheduledTask -TaskName 'bkup_postgres'
+
+# Stop a currently running task. This does not disable future scheduled runs.
+Stop-ScheduledTask -TaskName 'bkup_postgres'
+
+# Disable future runs only when intentionally suspending the schedule.
+Disable-ScheduledTask -TaskName 'bkup_postgres'
+
+# List backup files at least seven days old. This does not delete them.
+# Run this line in Command Prompt (cmd.exe), not PowerShell.
+forfiles /p "C:\Program Files\PostgreSQL\17\bkup_weekly" /d -7 /C "cmd /c echo @path"
+
+# 4. Inspect a backup archive before restoring
+# --------------------------------------------
+
+# List archive contents. Adjust the filter to find the schema or table needed.
+& 'C:\Program Files\PostgreSQL\17\bin\pg_restore.exe' --list 'C:\Program Files\PostgreSQL\17\bkup_2weekly\<archive>.custom.backup' | Select-String -Pattern 'TABLE DATA public' -CaseSensitive
+
+# 5. Restore into a separate database
+# -----------------------------------
+
+# Restore definitions in balui to an existing test database. Review the
+# archive's dependencies, ownership and extension requirements first.
+& 'C:\Program Files\PostgreSQL\17\bin\pg_restore.exe' -U postgres --schema-only --schema balui -d restored_db 'C:\Program Files\PostgreSQL\17\bkup_2weekly\<archive>.custom.backup'
+
+# Restore one public table from the archive. Check whether the target schema,
+# table and dependencies already exist before running this example.
+& 'C:\Program Files\PostgreSQL\17\bin\pg_restore.exe' -U postgres -d restored_db --schema public --table kml1 'C:\Program Files\PostgreSQL\17\bkup_2weekly\<archive>.custom.backup'
+
+# Restore only rows for an existing trusan.wwy_3d table. This can append rows
+# or fail on duplicate keys; it does not clear or replace existing data.
+& 'C:\Program Files\PostgreSQL\17\bin\pg_restore.exe' -U postgres --data-only -d restored_db --schema trusan --table wwy_3d 'C:\Program Files\PostgreSQL\17\bkup_2weekly\<archive>.custom.backup'
+
+# Notes
+# -----
+
+# Task Scheduler error 2147943726 can indicate invalid saved credentials.
+# Update the task's account credentials through Task Scheduler if needed.
+# A schema-only pg_dump/pg_restore may depend on objects outside that schema.
